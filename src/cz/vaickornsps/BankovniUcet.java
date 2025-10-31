@@ -10,4 +10,10 @@ public class BankovniUcet {
         this.jmenoMajitele = jmenoMajitele;
         this.stavUctu = stavUctu;
     }
+    public void vypisInfo(){
+        System.out.println("Číslo účtu: " + cisloUctu);
+        System.out.println("Číslo majitele: " + jmenoMajitele);
+        System.out.println("Stav účtu: " + stavUctu);
+
+    }
 }
